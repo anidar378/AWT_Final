@@ -1,0 +1,5 @@
+{"level":30,"time":"2026-12-30T11:21:52.265Z","service":"cui-events-frontend","correlationId":"exam-FA23-BCS-051","path":"/api/health","msg":"Starting health check"}
+{"level":30,"time":"2026-12-30T11:21:52.312Z","service":"cui-events-frontend","correlationId":"exam-FA23-BCS-051","status":"ok","apiStatus":"up","msg":"Health check completed"}
+{"level":30,"time":"2026-12-30T11:21:53.388Z","service":"cui-events-frontend","correlationId":"exam-FA23-BCS-051","path":"/api/health","msg":"Starting health check"}
+{"level":40,"time":"2026-12-30T11:21:53.397Z","service":"cui-events-frontend","correlationId":"exam-FA23-BCS-051","err":"fetch failed","msg":"Backend API health probe failed"}
+{"level":30,"time":"2026-12-30T11:21:53.398Z","service":"cui-events-frontend","correlationId":"exam-FA23-BCS-051","status":"degraded","apiStatus":"down","msg":"Health check completed"}

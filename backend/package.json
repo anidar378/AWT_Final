@@ -1,0 +1,14 @@
+{
+  "name": "cui-events-backend",
+  "version": "1.0.0",
+  "description": "CUI Events REST API for CSC337 Lab Final Exam",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
